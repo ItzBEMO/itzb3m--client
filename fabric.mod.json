@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "itzb3mpvp",
+  "version": "${version}",
+  "name": "ItzB3MØpvp",
+  "description": "Clean PvP + FPS boost mod for 26.3 - CPS, Keystrokes, Toggle Sprint",
+  "authors": [
+    "Ridzz"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/itzb3mpvp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.itzb3mpvp.client.ItzB3MPvpClient"
+    ]
+  },
+  "mixins": [
+    "itzb3mpvp.mixins.json",
+    {
+      "config": "itzb3mpvp.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
